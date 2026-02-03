@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292066912194",
+    "project_id": "randevu-app-a1744",
+    "storage_bucket": "randevu-app-a1744.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292066912194:android:abc00b3ce606fdb03ed85b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLEPU16aDhdBO8Fl0CeXCFXaI7nnH7hQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
